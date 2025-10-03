@@ -1,0 +1,24 @@
+{
+  "name": "Fetch Api endpoints",
+  "version": "1.0.0",
+  "description": "Fetch API endpoints from Network tab",
+  "manifest_version": 3,
+  "author": "Joplang ",
+  "permissions": [
+    "webRequest",
+    "webRequestBlocking",
+    "storage",
+    "tabs",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "API Tracker"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
